@@ -65,13 +65,13 @@ No stats panel, no pitch copy. The boot sequence + title + lede + bio blurb is t
 
 ### Current Builds Section
 
-Three build cards (same pattern as current tech page). Hermes Vox and Ragamuffin link
-to their GitHub repos; Ozymandosis links to its own site (ozymandosis.com) — it is a
+Three build cards (same pattern as current tech page). Hermes Vox and Lilim AI link
+to their GitHub repos; Age of Gold links to its own site (ageofgold.org) — it is a
 game with a public face of its own, not a repo-first project.
 
 1. **Hermes Vox** ([ACTIVE]) — "A voice for a Hermes agent. The entity speaking is the agent itself — not a persona laid over it — so the voice, the memory, the tools and the context all come from the instance you already run, over your own network. One interface over local, self-hosted and cloud voice backends; Android, shipping as signed releases and nightly builds."
-2. **Ragamuffin** ([ACTIVE]) — "A knowledge server for autonomous agents. Stores facts and documents so agents can answer questions about your systems without relying on their training data. Written in Go, backed by Qdrant, AGPL licensed. The memory layer for the whole House."
-3. **Ozymandosis** ([IN DEV]) — "A real-time strategy game of living light: grow a bioluminescent culture, evolve its creatures organ by organ, and outshine your rivals. Every hall, nest and spire is an organism too — it breathes, it grows, it shows its wounds — and six cultures each build a different way. Coming to Steam, iOS and Android." Link: https://ozymandosis.com
+2. **Age of Gold** ([ACTIVE]) — "An open-world pirate simulation in a living, open-source Caribbean: sailing, broadsides, boarding, swordplay and a full career from arrival to retirement, built in Babylon.js and generated at runtime from data. Now at a 1.0 release candidate, playable in the browser and packaged for Linux and Windows, with touch and gamepad controls." Link: https://ageofgold.org
+3. **Lilim AI** ([ACTIVE]) — "Old phones as inference servers for local agentic AI. Turns retired Android handsets into a local inference fleet for agents — hardware you already own, with no rented GPU in the middle." Link: https://github.com/chezgoulet/phonon (the repo still carries the old name; the public name is Lilim AI)
 
 ### Areas Section
 
@@ -88,7 +88,7 @@ Six technical areas, listed like files in a directory — short, lowercase, no n
 
 Log-format archive (same pattern as current). Tech-relevant only.
 
-**Active:** Uproot Technology LLC (2013–), Hermes Vox (2026–), Ozymandosis (2026–), The House (2025–), Covered Bridge Cooperative (tech infrastructure work)
+**Active:** Uproot Technology LLC (2013–), Hermes Vox (2026–), Age of Gold (2026–), Lilim AI (2026–), Ozymandosis (2026–), The House (2025–), Covered Bridge Cooperative (tech infrastructure work)
 **Completed:** Keyscrape (2014 — SSH key distribution research), Wotown (2015 — location-based mobile app), Hanover Stringed Instruments GM (2009–2017)
 
 ## What NOT to include
